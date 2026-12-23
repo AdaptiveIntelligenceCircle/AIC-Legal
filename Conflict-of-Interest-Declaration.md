@@ -1,7 +1,10 @@
 # Conflict of Interest Declaration
-**Adaptive Intelligence Circle Foundation**  
+**Adaptive Intelligence Circle Foundation** 
+
 Version: 0.1  
+
 Status: Draft  
+
 Last updated: 2026-12
 
 ## Purpose
