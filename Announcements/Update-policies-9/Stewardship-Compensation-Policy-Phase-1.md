@@ -1,7 +1,10 @@
 # Stewardship Compensation Policy — Phase 1
-**Adaptive Intelligence Circle Foundation**  
+**Adaptive Intelligence Circle Foundation** 
+
 Version: 0.1 (Draft – Post-DPGA)  
+
 Status: Proposed  
+
 Last updated: 2026-12
 
 ## 1. Purpose
