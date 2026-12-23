@@ -1,7 +1,10 @@
 # IOC Member Selection Checklist
 **Adaptive Intelligence Circle Foundation**  
+
 Version: 0.1 (Draft)  
+
 Status: Internal Working Document  
+
 Last updated: 2026-12
 
 ## Mục tiêu
